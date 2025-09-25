@@ -1,0 +1,41 @@
+-- Aggregate Functions
+-- SUM
+SELECT * FROM departments;
+SELECT * FROM employees;
+
+SELECT SUM(salary) FROM employees;
+-- COUNT
+SELECT COUNT(email) from employees;
+-- AVG
+SELECT AVG(salary) FROM employees;
+
+
+
+-- ROUND
+SELECT ROUND(AVG(salary) FROM employees;
+-- ORDER BY
+SELECT * FROM employees ORDER BY salary DESC;
+
+SELECT * FROM employees ORDER BY SALARY ASC;
+
+
+
+-- DISTINCT FUNCTION, LIMIT AND FETCH
+SELECT DISTINCT department FROM employees;
+
+SELECT DISTINCT department FROM employees
+ORDER BY 1
+LIMIT 10;
+
+SELECT DISTINCT department FROM employees;
+ORDER BY 1
+FETCH FIRST 10 ROWS ON
+
+
+
+
+SELECT employee_id, first_name || " " || last_name
+full_name,
+(salary > 140000) highly_paid
+from employees
+ORDER BY salary DESC;
